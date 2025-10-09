@@ -1,0 +1,70 @@
+{
+  "php": {
+    "version": "^8.0",
+    "description": "PHP 8.0 or higher is required"
+  },
+  "required_extensions": {
+    "json": {
+      "version": ">=1.3.7",
+      "description": "JSON encoding and decoding for OpenSearch API requests and responses",
+      "installation": {
+        "ubuntu_debian": "sudo apt-get install php-json",
+        "centos_rhel": "sudo yum install php-json",
+        "macos": "Usually bundled with PHP"
+      }
+    },
+    "curl": {
+      "version": "*",
+      "description": "HTTP client for making requests to OpenSearch",
+      "installation": {
+        "ubuntu_debian": "sudo apt-get install php-curl",
+        "centos_rhel": "sudo yum install php-curl",
+        "macos": "Usually bundled with PHP"
+      }
+    }
+  },
+  "required_packages": {
+    "ezimuel/ringphp": {
+      "version": "^1.2.2",
+      "description": "PHP HTTP client abstraction library"
+    },
+    "psr/log": {
+      "version": "^1|^2|^3",
+      "description": "PSR-3 logger interface"
+    },
+    "symfony/yaml": {
+      "version": "*",
+      "description": "YAML parser for configuration files"
+    }
+  },
+  "optional_extensions": {
+    "zip": {
+      "version": "*",
+      "description": "Required for development tasks (require-dev)",
+      "installation": {
+        "ubuntu_debian": "sudo apt-get install php-zip",
+        "centos_rhel": "sudo yum install php-zip",
+        "macos": "Usually bundled with PHP"
+      }
+    }
+  },
+  "suggested_packages": {
+    "monolog/monolog": {
+      "description": "Allows for client-level logging and tracing",
+      "installation": "composer require monolog/monolog"
+    },
+    "aws/aws-sdk-php": {
+      "version": "^3.0.0",
+      "description": "Required for AWS SigV4 authentication (OpenSearch Service)",
+      "installation": "composer require aws/aws-sdk-php"
+    }
+  },
+  "verification_commands": {
+    "php_version": "php -v",
+    "list_extensions": "php -m",
+    "check_curl": "php -r \"echo extension_loaded('curl') ? 'curl is loaded' : 'curl is NOT loaded';\"",
+    "check_json": "php -r \"echo extension_loaded('json') ? 'json is loaded' : 'json is NOT loaded';\"",
+    "composer_packages": "composer show",
+    "run_checker_script": "php check_required_modules.php"
+  }
+}
