@@ -1,0 +1,119 @@
+{
+  "project": "opensearch-php",
+  "description": "PHP Client for OpenSearch",
+  "package_name": "opensearch-project/opensearch-php",
+  "required_modules": {
+    "runtime": {
+      "php": {
+        "version": "^8.0",
+        "type": "language",
+        "required": true
+      },
+      "ext-json": {
+        "version": ">=1.3.7",
+        "type": "php_extension",
+        "description": "JSON extension for PHP",
+        "required": true
+      },
+      "ext-curl": {
+        "version": "*",
+        "type": "php_extension",
+        "description": "cURL extension for HTTP requests",
+        "required": true
+      },
+      "ezimuel/ringphp": {
+        "version": "^1.2.2",
+        "type": "composer_package",
+        "description": "PHP port of Guzzle Ring",
+        "required": true
+      },
+      "psr/log": {
+        "version": "^1|^2|^3",
+        "type": "composer_package",
+        "description": "PSR-3 logger interface",
+        "required": true
+      },
+      "symfony/yaml": {
+        "version": "*",
+        "type": "composer_package",
+        "description": "Symfony YAML component",
+        "required": true
+      }
+    },
+    "development": {
+      "ext-zip": {
+        "version": "*",
+        "type": "php_extension",
+        "description": "ZIP extension for PHP",
+        "required": false
+      },
+      "aws/aws-sdk-php": {
+        "version": "^3.0",
+        "type": "composer_package",
+        "description": "AWS SDK for PHP",
+        "required": false
+      },
+      "friendsofphp/php-cs-fixer": {
+        "version": "^3.0",
+        "type": "composer_package",
+        "description": "PHP Coding Standards Fixer",
+        "required": false
+      },
+      "mockery/mockery": {
+        "version": "^1.2",
+        "type": "composer_package",
+        "description": "Mocking framework for PHPUnit",
+        "required": false
+      },
+      "phpstan/phpstan": {
+        "version": "^1.7.15",
+        "type": "composer_package",
+        "description": "PHP Static Analysis Tool",
+        "required": false
+      },
+      "phpstan/phpstan-mockery": {
+        "version": "^1.1.0",
+        "type": "composer_package",
+        "description": "PHPStan Mockery extension",
+        "required": false
+      },
+      "phpunit/phpunit": {
+        "version": "^9.3",
+        "type": "composer_package",
+        "description": "PHP testing framework",
+        "required": false
+      },
+      "symfony/finder": {
+        "version": "~4.0 || ~5.0",
+        "type": "composer_package",
+        "description": "Symfony Finder component",
+        "required": false
+      }
+    },
+    "suggested": {
+      "monolog/monolog": {
+        "type": "composer_package",
+        "description": "Allows for client-level logging and tracing",
+        "required": false
+      },
+      "aws/aws-sdk-php": {
+        "version": "^3.0.0",
+        "type": "composer_package",
+        "description": "Required in order to use the SigV4 handler for AWS authentication",
+        "required": false
+      }
+    }
+  },
+  "compatibility": {
+    "client_version_1.0.0": "OpenSearch 1.0.0-2.1.0",
+    "client_version_2.x.x": "OpenSearch 1.0.0-2.x.x"
+  },
+  "licenses": [
+    "Apache-2.0",
+    "LGPL-2.1-only"
+  ],
+  "installation": {
+    "method": "composer",
+    "command": "composer require opensearch-project/opensearch-php"
+  }
+}
