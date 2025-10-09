@@ -1,0 +1,129 @@
+{
+  "project": "opensearch-project/opensearch-php",
+  "description": "PHP Client for OpenSearch",
+  "runtime_requirements": {
+    "php": {
+      "version": "^8.0",
+      "description": "Minimum PHP version 8.0"
+    },
+    "required_extensions": {
+      "ext-json": {
+        "version": ">=1.3.7",
+        "description": "JSON extension for PHP"
+      },
+      "ext-curl": {
+        "version": "*",
+        "description": "cURL extension for HTTP requests"
+      }
+    },
+    "required_packages": {
+      "ezimuel/ringphp": {
+        "version": "^1.2.2",
+        "description": "HTTP client abstraction library"
+      },
+      "psr/log": {
+        "version": "^1|^2|^3",
+        "description": "PSR-3 logging interface"
+      },
+      "symfony/yaml": {
+        "version": "*",
+        "description": "YAML parser and dumper"
+      }
+    }
+  },
+  "development_requirements": {
+    "ext-zip": {
+      "version": "*",
+      "description": "ZIP extension for PHP"
+    },
+    "aws/aws-sdk-php": {
+      "version": "^3.0",
+      "description": "AWS SDK for PHP (required for SigV4 handler)"
+    },
+    "friendsofphp/php-cs-fixer": {
+      "version": "^3.0",
+      "description": "Code style fixer"
+    },
+    "mockery/mockery": {
+      "version": "^1.2",
+      "description": "Mocking library for testing"
+    },
+    "phpstan/phpstan": {
+      "version": "^1.7.15",
+      "description": "Static analysis tool"
+    },
+    "phpstan/phpstan-mockery": {
+      "version": "^1.1.0",
+      "description": "PHPStan extension for Mockery"
+    },
+    "phpunit/phpunit": {
+      "version": "^9.3",
+      "description": "Testing framework"
+    },
+    "symfony/finder": {
+      "version": "~4.0 || ~5.0",
+      "description": "File and directory finder"
+    }
+  },
+  "suggested_packages": {
+    "monolog/monolog": {
+      "description": "Allows for client-level logging and tracing"
+    },
+    "aws/aws-sdk-php": {
+      "version": "^3.0.0",
+      "description": "Required in order to use the SigV4 handler"
+    }
+  },
+  "opensearch_namespaces": [
+    "AbstractNamespace",
+    "AsynchronousSearchNamespace",
+    "AsyncSearchNamespace",
+    "BooleanRequestWrapper",
+    "CatNamespace",
+    "ClusterNamespace",
+    "DanglingIndicesNamespace",
+    "DataFrameTransformDeprecatedNamespace",
+    "FlowFrameworkNamespace",
+    "IndicesNamespace",
+    "IngestNamespace",
+    "InsightsNamespace",
+    "IsmNamespace",
+    "KnnNamespace",
+    "ListNamespace",
+    "MlNamespace",
+    "MonitoringNamespace",
+    "NamespaceBuilderInterface",
+    "NodesNamespace",
+    "NotificationsNamespace",
+    "ObservabilityNamespace",
+    "PplNamespace",
+    "QueryNamespace",
+    "RemoteStoreNamespace",
+    "ReplicationNamespace",
+    "RollupsNamespace",
+    "SearchableSnapshotsNamespace",
+    "SearchPipelineNamespace",
+    "SecurityNamespace",
+    "SmNamespace",
+    "SnapshotNamespace",
+    "SqlNamespace",
+    "SslNamespace",
+    "TasksNamespace",
+    "TransformsNamespace",
+    "WlmNamespace"
+  ],
+  "core_components": [
+    "Client",
+    "ClientBuilder",
+    "Transport",
+    "EndpointFactory",
+    "ConnectionPool",
+    "Connections",
+    "Serializers",
+    "Handlers"
+  ],
+  "licenses": [
+    "Apache-2.0",
+    "LGPL-2.1-only"
+  ]
+}
